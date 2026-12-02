@@ -80,7 +80,7 @@ wait_for_console() {
 # Pinned by release tag and digest. The tag says which release this is and the
 # digest says exactly which bytes, so a rebuilt tag is a visible change rather
 # than a silent one.
-EMU_IMAGE="ghcr.io/jamesbraid/unifi-emu:0.5.5@sha256:f57b072fa5af615ba4b572b8e61f0fb025103961d44c8004c9c53a3d3356f841"
+EMU_IMAGE="ghcr.io/jamesbraid/unifi-emu:0.6.0@sha256:4a78ace0a82aed5831e45bd1702dc6b7962197c995791f6cb9979e4b34519eb0"
 EMU_NAME="unifi-emu"
 EMU_SPEC="$HERE/devices.json"
 
